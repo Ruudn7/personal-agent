@@ -1,0 +1,34 @@
+# Obsidian internals
+.obsidian/
+vault/.obsidian/
+
+# Environment and secrets
+.env
+.env.local
+*.key
+
+# Raw personal source documents (kept out of the public repo)
+vault/sources/
+
+# Local machine settings
+.claude/settings.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Node modules (for MCP servers)
+node_modules/
+
+# Python venv / cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Scratch / temp build artifacts
+scratchpad/
+*.tmp
+*.bak
